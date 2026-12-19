@@ -1,13 +1,13 @@
 ## Open Source Contributor | Backend & Cloud-Native Systems
 
-I'm a second-year CSE student at IIIT Kota, focused on building reliable backend systems and contributing to the Kubernetes and broader CNCF ecosystem.
+I'm a second-year CSE student at IIIT Kota, focused on building reliable backend systems and contributing to the Kubernetes, CNCF, and systems open-source ecosystem.
 
-* **HAMi CNCF Member** — Contributing to GPU virtualization, scheduler reliability, memory reservation, MIG device allocation, and admission webhooks
-* **22 Merged PRs in HAMi** — Core contributions across `Project-HAMi/HAMi` (30 merged across the HAMi ecosystem)
-* **30+ Merged PRs in CNCF** — Contributed to HAMi, Numaflow, Apicurio Registry & OpenYurt across Kubernetes scheduling, stream processing, and edge systems
-* **60+ Merged PRs across 20+ Repositories** — Upstream contributions spanning Kubernetes (`k8s/kubernetes`, `k8s-sigs/headlamp`), Volcano, and Kornia
-* **800+ GitHub Contributions** through upstream development, debugging, code reviews, testing, and maintenance
-* **B.Tech CSE @ IIIT Kota, Class of 2029**
+- **HAMi CNCF Member** — Contributing to GPU virtualization, scheduler reliability, memory reservation, MIG device allocation, and admission webhooks
+- **24 Merged PRs in HAMi** — Core contributions across Project-HAMi/HAMi (32 merged across the HAMi ecosystem)
+- **40+ Merged PRs in CNCF** — Contributed to HAMi, Numaflow, Apicurio Registry, and OpenYurt across Kubernetes scheduling, stream processing, and edge systems
+- **80+ Merged PRs across 25+ Repositories** — Upstream contributions spanning Project-HAMi, Numaflow, OpenPrinting/libcupsfilters, AOSSIE-Org, and Kornia
+- **1K+ GitHub Contributions** through upstream development, debugging, code reviews, testing, and maintenance
+- **B.Tech CSE @ IIIT Kota, Class of 2029**
 
 
 **Tech Stack**
