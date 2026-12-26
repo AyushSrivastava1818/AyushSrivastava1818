@@ -5,7 +5,7 @@ I'm a second-year CSE student at IIIT Kota, focused on building reliable backend
 - **HAMi CNCF Member** — Contributing to GPU virtualization, scheduler reliability, memory reservation, MIG device allocation, and admission webhooks
 - **25 Merged PRs in HAMi** — Core contributions across Project-HAMi/HAMi (33 merged across the HAMi ecosystem)
 - **40+ Merged PRs in CNCF** — Contributed to HAMi, Numaflow, Apicurio Registry, and OpenYurt across Kubernetes scheduling, stream processing, and edge systems
-- **80+ Merged PRs across 25+ Repositories** — Upstream contributions spanning Project-HAMi, Numaflow, OpenPrinting/libcupsfilters, AOSSIE-Org, and Kornia
+- **125+ Merged PRs across 25+ Repositories** — Upstream contributions spanning Project-HAMi, Numaflow, OpenPrinting/libcupsfilters, AOSSIE-Org, and Kornia
 - **1K+ GitHub Contributions** through upstream development, debugging, code reviews, testing, and maintenance
 - **B.Tech CSE @ IIIT Kota, Class of 2029**
 
