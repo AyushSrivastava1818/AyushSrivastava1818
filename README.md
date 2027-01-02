@@ -1,14 +1,13 @@
 ## Open Source Contributor | Backend & Cloud-Native Systems
 
-I'm a second-year CSE student at IIIT Kota, focused on building reliable backend systems and contributing to the Kubernetes, CNCF, and systems open-source ecosystem.
+I'm a second-year B.Tech CSE student at IIIT Kota (Class of 2029), focused on building reliable backend systems and contributing to Kubernetes, CNCF, and systems open-source projects.
 
-- **HAMi CNCF Member** — Contributing to GPU virtualization, scheduler reliability, memory reservation, MIG device allocation, and admission webhooks
-- **25 Merged PRs in HAMi** — Core contributions across Project-HAMi/HAMi (33 merged across the HAMi ecosystem)
-- **40+ Merged PRs in CNCF** — Contributed to HAMi, Numaflow, Apicurio Registry, and OpenYurt across Kubernetes scheduling, stream processing, and edge systems
-- **150+ Merged PRs across 35+ Repositories** — Upstream contributions spanning Project-HAMi, Numaflow, OpenPrinting/libcupsfilters, AOSSIE-Org, and Kornia
-- **1K+ GitHub Contributions** through upstream development, debugging, code reviews, testing, and maintenance
-- **B.Tech CSE @ IIIT Kota, Class of 2029**
-
+* **HAMi CNCF Member** — Contributing to GPU virtualization, scheduler concurrency & state safety, NUMA/MIG & multi-vendor device allocation, DRA, admission webhooks, `TokenReview` auth, and Helm security hardening
+* **25 Merged PRs in HAMi (38 across the HAMi ecosystem)** — Core contributions across `Project-HAMi/HAMi`, `volcano-vgpu-device-plugin`, `HAMi-DRA`, `HAMi-core`, and `amd-dra-driver`
+* **45+ Merged PRs in CNCF** — Upstream contributions to HAMi and Numaflow spanning Kubernetes GPU scheduling, DRA, cron autoscaling, and SQS/Pulsar stream processing
+* **200+ Merged PRs across 37 Repositories** — Upstream contributions spanning `Project-HAMi`, `OpenPrinting` (`libcupsfilters`, `cups-filters`, `libppd`, `cups-browsed`), `AOSSIE-Org`, `kornia`, `Numaflow`, and `Apicurio Registry`
+* **1.5K+ GitHub Contributions** — Through upstream feature development, race-condition/deadlock debugging, security hardening, code reviews, and testing
+* **B.Tech CSE @ IIIT Kota, Class of 2029**
 
 **Tech Stack**
 &nbsp;
